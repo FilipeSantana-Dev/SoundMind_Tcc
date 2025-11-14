@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoundMind - Encontre Instituições</title>
+  <link rel="stylesheet" href="Recomendacao.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">
+        <span class="icon">🏥</span>
+        <h2>SoundMind</h2>
+      </div>
+      <nav class="nav">
+        <a href="#">Início</a>
+        <a href="#">Sobre</a>
+        <a class="active" href="#">Instituições</a>
+        <a href="#">Recursos</a>
+        <a href="#">Contato</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="search-section">
+        <h1>Pesquisar Instituições</h1>
+        <p>Encontre hospitais e centros de atendimento especializados no tratamento da ansiedade.</p>
+
+        <label for="location">Localização</label>
+        <input type="text" id="location" placeholder="Cidade, estado ou CEP" />
+
+        <label for="service">Tipo de Serviço</label>
+        <select id="service">
+          <option>Todos os serviços</option>
+          <option>Musicoterapia</option>
+          <option>Terapia Cognitivo-Comportamental</option>
+          <option>Aconselhamento</option>
+          <option>Grupos de Apoio</option>
+        </select>
+
+        <button id="searchBtn">Pesquisar</button>
+      </section>
+
+      <section id="results" class="results hidden">
+        <h2>Resultados</h2>
+        <div id="institutionsList"></div>
+      </section>
+
+      <section class="map">
+        <img src="mapa.jpg" alt="Mapa interativo mostrando a localização de hospitais e centros de atendimento." />
+      </section>
+    </main>
+  </div>
+</body>
+</html>

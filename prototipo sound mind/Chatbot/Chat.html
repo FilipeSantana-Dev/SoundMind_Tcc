@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoundMind</title>
+  <link rel="stylesheet" href="Chat.css" />
+  <script src="Chat.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="logo">
+        <span class="icon">🎵</span>
+        <h1>Serene Sounds</h1>
+      </div>
+      <nav class="nav">
+        <a href="/Home/home.html">Início</a>
+        <a href="/">Help Mind</a>
+        <a href="#">Calm Chat</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section class="intro">
+        <h2>Encontre a Playlist Perfeita para Acalmar Sua Mente</h2>
+        <p>Descreva como você está se sentindo e nossa IA criará uma playlist personalizada para ajudar a aliviar a ansiedade.</p>
+      </section>
+
+      <section class="form-section">
+        <textarea id="inputText" placeholder="Como você está se sentindo hoje?"></textarea>
+        <button id="generateBtn">Gerar Playlist</button>
+      </section>
+
+      <section id="playlistResult" class="playlist hidden">
+        <!-- Resultado da playlist gerada aparecerá aqui -->
+      </section>
+    </main>
+  </div>
+</body>
+</html>
